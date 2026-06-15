@@ -59,5 +59,11 @@ public class App {
 				new BigDecimal(128998.22), Departamento.INFORMATICA);
 		
 		System.out.println(empleado5);
+		
+		
+		//mostrar el horario de comida 4
+		
+		empleado5.muestraHorarioDeComida();
+		
 	}
 }
